@@ -1,0 +1,122 @@
+{
+  "dataset": {
+    "raw_rows": 301,
+    "duplicates_removed": 2,
+    "clean_rows": 299,
+    "missing_values": {
+      "Car_Name": 0,
+      "Year": 0,
+      "Selling_Price": 0,
+      "Present_Price": 0,
+      "Driven_kms": 0,
+      "Fuel_Type": 0,
+      "Selling_type": 0,
+      "Transmission": 0,
+      "Owner": 0
+    },
+    "reference_year": 2019,
+    "segment_distribution": {
+      "Standard Car": 142,
+      "Two-Wheeler": 101,
+      "Premium/SUV": 56
+    },
+    "fuel_distribution": {
+      "Petrol": 239,
+      "Diesel": 58,
+      "CNG": 2
+    },
+    "selling_type_distribution": {
+      "Dealer": 193,
+      "Individual": 106
+    },
+    "transmission_distribution": {
+      "Manual": 260,
+      "Automatic": 39
+    }
+  },
+  "split": {
+    "train_size": 239,
+    "test_size": 60
+  },
+  "best_model": "Linear Regression",
+  "models": {
+    "Linear Regression": {
+      "cv_mean_r2": 0.9633,
+      "cv_std_r2": 0.0098,
+      "cv_mean_rmse": 0.9272,
+      "test_r2": 0.9447,
+      "test_rmse": 1.1939,
+      "test_mae": 0.7264,
+      "test_mape_pct": 33.32
+    },
+    "Ridge Regression (alpha=1.0)": {
+      "cv_mean_r2": 0.9621,
+      "cv_std_r2": 0.0108,
+      "cv_mean_rmse": 0.9324,
+      "test_r2": 0.9289,
+      "test_rmse": 1.3536,
+      "test_mae": 0.7973,
+      "test_mape_pct": 40.75
+    },
+    "Lasso Regression (alpha=0.05)": {
+      "cv_mean_r2": 0.9592,
+      "cv_std_r2": 0.0212,
+      "cv_mean_rmse": 0.8907,
+      "test_r2": 0.8952,
+      "test_rmse": 1.6435,
+      "test_mae": 0.9349,
+      "test_mape_pct": 33.74
+    },
+    "Decision Tree (max_depth=6)": {
+      "cv_mean_r2": 0.9133,
+      "cv_std_r2": 0.0331,
+      "cv_mean_rmse": 1.4367,
+      "test_r2": 0.8243,
+      "test_rmse": 2.1281,
+      "test_mae": 1.078,
+      "test_mape_pct": 28.84
+    },
+    "Random Forest (200 trees)": {
+      "cv_mean_r2": 0.9219,
+      "cv_std_r2": 0.0394,
+      "cv_mean_rmse": 1.3511,
+      "test_r2": 0.7725,
+      "test_rmse": 2.4214,
+      "test_mae": 1.1699,
+      "test_mape_pct": 28.37
+    },
+    "Extra Trees (200 trees)": {
+      "cv_mean_r2": 0.9314,
+      "cv_std_r2": 0.0564,
+      "cv_mean_rmse": 1.2657,
+      "test_r2": 0.8563,
+      "test_rmse": 1.9247,
+      "test_mae": 0.9149,
+      "test_mape_pct": 24.17
+    },
+    "Gradient Boosting (200 trees)": {
+      "cv_mean_r2": 0.9301,
+      "cv_std_r2": 0.0277,
+      "cv_mean_rmse": 1.2851,
+      "test_r2": 0.8771,
+      "test_rmse": 1.7794,
+      "test_mae": 0.8436,
+      "test_mape_pct": 22.74
+    }
+  },
+  "permutation_feature_importance": {
+    "Present_Price": 1.4209,
+    "Price_x_Age": 0.4703,
+    "Present_Per_Year": 0.233,
+    "Fuel_Type": 0.0152,
+    "Log_Present_Price": 0.0106,
+    "Vehicle_Segment": 0.0071,
+    "Kms_Per_Year": 0.0031,
+    "Selling_type": 0.0012,
+    "Owner": 0.0007,
+    "Car_Age": 0.0003,
+    "Log_Driven_Kms": 0.0002,
+    "Driven_kms": 0.0,
+    "Transmission": -0.0013
+  }
+}
